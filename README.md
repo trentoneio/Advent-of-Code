@@ -21,6 +21,10 @@ Solutions are organized by year and day:
 
 The exact files vary by challenge, because some days require a script, some require data, and some require a long stare out the window.
 
+## A Note on the Git History
+
+The 2025 solutions were imported from an older repository that was started for 2025 only. The import landed as a side branch that merged back into this one, which is why the history graph has an odd detour through 2025. All Advent of Code work, past and future, now lives in this repository; the old 2025-only repository is being retired.
+
 ## Running a Solution
 
 Unless a folder says otherwise, enter a solution's directory and run it with your usual language tooling. Some solutions may contain challenge-specific setup or absolute paths; this is part of the journey.
