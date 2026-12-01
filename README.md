@@ -19,7 +19,7 @@ Solutions are organized by year and day:
     ...
 ```
 
-The exact files vary by challenge, because some days require a script, some require data, and some require a long stare out the window.
+Puzzle inputs and puzzle text are deliberately absent: the [Advent of Code About page](https://adventofcode.com/about) asks that they not be redistributed. This repository holds solutions only.
 
 ## A Note on the Git History
 
@@ -27,4 +27,4 @@ The 2025 solutions were imported from an older repository that was started for 2
 
 ## Running a Solution
 
-Unless a folder says otherwise, enter a solution's directory and run it with your usual language tooling. Some solutions may contain challenge-specific setup or absolute paths; this is part of the journey.
+Unless a folder says otherwise, enter a solution's directory and run it with your usual language tooling. Solutions read their puzzle input from a local file, so place the day's input (from adventofcode.com) where the script expects it first. Some solutions may contain challenge-specific setup or absolute paths; this is part of the journey.

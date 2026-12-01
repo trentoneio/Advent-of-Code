@@ -1,0 +1,8 @@
+# Advent of Code puzzle inputs and puzzle text are never committed
+# (redistribution is disallowed, see the About page: adventofcode.com/about).
+# They are kept on disk for running solutions and ignored by git.
+*input*.txt
+fout.txt
+IDs
+IDs-sample
+Prompts
