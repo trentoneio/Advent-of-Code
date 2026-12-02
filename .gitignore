@@ -7,3 +7,8 @@ IDs
 IDs-sample
 Prompts
 .vscode/
+
+# Compiled solution binaries, kept on disk but never committed
+2025/*/puzzle1
+2025/*/puzzle2
+2025/*/puzzle3
