@@ -2,6 +2,7 @@
 # (redistribution is disallowed, see the About page: adventofcode.com/about).
 # They are kept on disk for running solutions and ignored by git.
 *input*
+*examples*
 fout.txt
 IDs
 IDs-sample
