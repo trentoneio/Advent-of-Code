@@ -10,6 +10,7 @@ Prompts
 .vscode/
 
 # Compiled solution binaries, kept on disk but never committed
+__pycache__/
 2025/*/puzzle1
 2025/*/puzzle2
 2025/*/puzzle3
